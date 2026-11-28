@@ -16,7 +16,34 @@
   <img src="assets/demo.gif" alt="YoYo Player: opening a video, seeking, the playlist, the menus and mini mode" width="800">
 </p>
 
-<p align="center">No ads. No tracking. No network access.<br><a href="#العربية">العربية</a></p>
+<h3 align="center">A free, open-source alternative to QQPlayer.<br>The layout you know, rebuilt from scratch in Rust.</h3>
+
+<p align="center">No ads. No telemetry. No network access.<br><a href="#العربية">العربية</a></p>
+
+The control bar, the playlist on the right, the menus and the shortcuts are where QQPlayer users expect them. Underneath it is a new player, written from scratch with Rust, Slint and libmpv.
+
+## Why switch from QQPlayer?
+
+We read 132 public reviews of QQPlayer. YoYo Player is built around what people asked for.
+
+| Users said | YoYo Player |
+|---|---|
+| "Five years without an update" | Actively developed, and open source so it can't be abandoned |
+| MKV and WebM files play without sound or picture | Current FFmpeg through libmpv |
+| Stutters and freezes on big files | Hardware decoding through mpv |
+| The playlist order is random | Natural name order (2 before 10), and it plays the rest of the folder |
+| Playback speed resets on every file | Remembers your speed and volume |
+| Subtitles don't load by themselves | Loads the matching subtitle file, and you can drop in an `.srt` |
+
+| | YoYo Player | QQPlayer 4.6 |
+|---|---|---|
+| Price | Free | Free |
+| Open source | Yes (GPL-3.0) | No |
+| Telemetry | None, works offline | Ships statistics and log-upload modules |
+| Network library | None | OpenSSL 1.0.1j (2014) |
+| Decoder | Current FFmpeg via libmpv | FFmpeg 4.0 fork (2018) |
+| Architecture | 64-bit | 32-bit |
+
 
 ## Features
 
@@ -66,6 +93,12 @@ cargo run -p yoyo-app
 
 Bug reports, ideas and pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Not affiliated with QQPlayer
+
+YoYo Player is an independent project. It contains no code, binaries, icons, artwork, sounds or text from QQPlayer. Its layout follows QQPlayer so that switching is easy; every icon and the logo were drawn from scratch.
+
+YoYo Player is not affiliated with, endorsed by or connected to Tencent. "QQPlayer" is a trademark of its owner and is named here only to describe the familiar layout and to compare the two programs.
+
 ## License
 
 [GPL-3.0-or-later](LICENSE). Third-party software is listed in [ATTRIBUTION.md](ATTRIBUTION.md).
@@ -76,7 +109,7 @@ Bug reports, ideas and pull requests are welcome: see [CONTRIBUTING.md](CONTRIBU
 
 ## العربية
 
-**YoYo Player** مشغّل فيديو لسطح المكتب: سريع ونظيف، بلا إعلانات ولا تتبّع ولا اتصال بالشبكة. مبني بلغة Rust وواجهة Slint ومحرك libmpv.
+**YoYo Player** بديل مجاني ومفتوح المصدر لـ QQPlayer، بالواجهة التي تعرفها، مكتوب من الصفر: سريع ونظيف، بلا إعلانات ولا تتبّع ولا اتصال بالشبكة. مبني بلغة Rust وواجهة Slint ومحرك libmpv.
 
 - يشغّل أغلب الصيغ مع فك الترميز بالعتاد
 - قائمة تشغيل بترتيب طبيعي للأسماء، وتشغيل باقي المجلد تلقائياً
@@ -84,5 +117,7 @@ Bug reports, ideas and pull requests are welcome: see [CONTRIBUTING.md](CONTRIBU
 - وضع مصغّر، ودائماً في الأعلى، وملء الشاشة
 
 هذه نسخة تجريبية مبكرة. المساهمات مرحّب بها بالعربية أو الإنجليزية.
+
+YoYo Player مشروع مستقل لا علاقة له بشركة Tencent، ولا يحتوي أي كود أو أيقونة أو صورة من QQPlayer.
 
 </div>
